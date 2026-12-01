@@ -1136,6 +1136,8 @@
   .contact__app .btn { margin-top: 6px; }
   .contact__app { scroll-margin-top: 96px; }
   .contact__stores { display: flex; flex-wrap: wrap; gap: 10px; }
+  .contact__demo { display: grid; gap: 12px; justify-items: start; margin-top: 24px; }
+  .contact__demo p { color: var(--fg-muted); max-width: 46ch; }
   .form { position: relative; display: grid; gap: 20px; padding: clamp(24px, 3.5vw, 44px); border-radius: var(--r-lg); background: var(--night-deep); border: 1px solid var(--line); }
   .form__row { display: grid; gap: 20px; }
   @media (min-width: 640px) { .form__row--2 { grid-template-columns: 1fr 1fr; } }

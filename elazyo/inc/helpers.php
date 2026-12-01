@@ -18,6 +18,7 @@ function elazyo_defaults() {
 		// Liens et contact.
 		'app_url'            => 'https://app.elazyo.fr/',
 		'contact_email'      => '',
+		'calendly_url'       => '',
 		'appstore_url'       => 'https://apps.apple.com/fr/app/elazyo/id6824994771',
 		'playstore_url'      => 'https://play.google.com/store/apps/details?id=fr.elazyo.app',
 		// Bandeau et offre Clubs Fondateurs.
@@ -192,5 +193,23 @@ function elazyo_store_attrs() {
 		esc_url( elazyo_anchor( 'telecharger' ) ),
 		esc_url( (string) elazyo_mod( 'appstore_url' ) ),
 		esc_url( (string) elazyo_mod( 'playstore_url' ) )
+	);
+}
+
+/**
+ * Bouton « Réserver une démo » vers Calendly, ouvert dans un nouvel onglet (aucun script
+ * ni cookie de Calendly sur le site). Rien n’est affiché tant que le lien n’est pas renseigné.
+ *
+ * @param string $class Classes du bouton.
+ */
+function elazyo_demo_button( $class = 'btn btn--ghost btn--lg' ) {
+	$url = (string) elazyo_mod( 'calendly_url' );
+	if ( ! $url ) {
+		return;
+	}
+	printf(
+		'<a class="%1$s" href="%2$s" target="_blank" rel="noopener">Réserver une démo de 20 min<span class="sr-only"> (nouvel onglet)</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>',
+		esc_attr( $class ),
+		esc_url( $url )
 	);
 }

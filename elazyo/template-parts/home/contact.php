@@ -18,6 +18,12 @@ $a = elazyo_asset_base();
           <span class="line"><span>votre club.</span></span>
         </h2>
         <p class="lead" data-reveal>Une démo, une candidature Club Fondateur, une question ou un partenariat&nbsp;: écrivez-nous, nous vous répondons par e-mail.</p>
+        <?php if ( elazyo_mod( 'calendly_url' ) ) : ?>
+        <div class="contact__demo" data-reveal>
+          <p>Vous préférez en parler de vive voix&#8239;? Choisissez un créneau de 20 minutes&nbsp;: on vous montre l’appli sur votre club.</p>
+          <?php elazyo_demo_button( 'btn btn--elan btn--md' ); ?>
+        </div>
+        <?php endif; ?>
         <div class="contact__app" id="telecharger" data-reveal>
           <p class="contact__app-title">Envie d’essayer tout de suite&#8239;?</p>
           <p>Téléchargez l’appli, gratuite pour les joueurs, sur iPhone et Android.</p>

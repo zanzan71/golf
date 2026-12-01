@@ -1,4 +1,5 @@
 <?php
+if ( ! empty( $_GET['cal'] ) ) { $GLOBALS['banc_mods_pre'] = array( 'calendly_url' => 'https://calendly.com/elazyo/demo' ); }
 /**
  * Routeur du banc d’essai : php -S 127.0.0.1:8090 banc/routeur.php (depuis elazyo-wp/).
  *

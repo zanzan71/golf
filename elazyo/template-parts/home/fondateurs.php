@@ -70,6 +70,7 @@ $a = elazyo_asset_base();
 
         <div class="cta-row cta-row--left">
           <a class="btn btn--elan btn--lg" href="#contact" data-prefill-objet="club-fondateur" data-prefill-profil="president">Candidater<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <?php elazyo_demo_button(); ?>
           <p class="cta-row__note">Un simple accord par e-mail suffit pour réserver votre place.</p>
         </div>
       </div>

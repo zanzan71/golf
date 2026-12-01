@@ -14,7 +14,7 @@ define( 'BANC_STATE', '/tmp/banc-wp-state.json' );
 $GLOBALS['banc_hooks']   = array();
 $GLOBALS['banc_styles']  = array();
 $GLOBALS['banc_scripts'] = array();
-$GLOBALS['banc_mods']    = array();
+$GLOBALS['banc_mods']    = $GLOBALS['banc_mods_pre'] ?? array();
 $GLOBALS['banc_view']    = array( 'front' => true );
 $GLOBALS['banc_posts']   = array();
 $GLOBALS['banc_i']       = -1;
