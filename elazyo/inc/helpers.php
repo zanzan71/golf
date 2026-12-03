@@ -23,7 +23,7 @@ function elazyo_defaults() {
 		'playstore_url'      => 'https://play.google.com/store/apps/details?id=fr.elazyo.app',
 		// Bandeau et offre Clubs Fondateurs.
 		'annonce_afficher'   => true,
-		'fondateurs_places'  => 10,
+		'fondateurs_places'  => 100,
 		'fondateurs_date'    => '30 juin 2027',
 		// Haut de page.
 		'hero_label'         => 'L’appli de gestion des clubs de foot amateur',
