@@ -21,7 +21,7 @@ $a = elazyo_asset_base();
           <li><a class="link" href="<?php echo esc_url( elazyo_anchor( 'application' ) ); ?>">L’appli</a></li>
           <li><a class="link" href="<?php echo esc_url( elazyo_anchor( 'profils' ) ); ?>">Pour qui</a></li>
           <li><a class="link" href="<?php echo esc_url( elazyo_anchor( 'my-card' ) ); ?>">MY CARD</a></li>
-          <li><a class="link" href="<?php echo esc_url( elazyo_anchor( 'clubs-fondateurs' ) ); ?>">Clubs Fondateurs</a></li>
+          <li><a class="link" href="<?php echo esc_url( elazyo_anchor( 'clubs-partenaires' ) ); ?>">Clubs Partenaires</a></li>
           <li><a class="link" href="<?php echo esc_url( elazyo_anchor( 'faq' ) ); ?>">Questions</a></li>
           <?php if ( elazyo_news_url() ) : ?><li><a class="link" href="<?php echo esc_url( elazyo_news_url() ); ?>">Actualités</a></li><?php endif; ?>
           <li><a class="link" href="<?php echo esc_url( elazyo_anchor( 'contact' ) ); ?>">Contact</a></li>

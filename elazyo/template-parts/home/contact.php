@@ -17,7 +17,7 @@ $a = elazyo_asset_base();
           <span class="line"><span>Parlons de</span></span>
           <span class="line"><span>votre club.</span></span>
         </h2>
-        <p class="lead" data-reveal>Une démo, une candidature Club Fondateur, une question ou un partenariat&nbsp;: écrivez-nous, nous vous répondons par e-mail.</p>
+        <p class="lead" data-reveal>Une démo, une candidature Club Partenaire, une question ou un partenariat&nbsp;: écrivez-nous, nous vous répondons par e-mail.</p>
         <?php if ( elazyo_mod( 'calendly_url' ) ) : ?>
         <div class="contact__demo" data-reveal>
           <p>Vous préférez en parler de vive voix&#8239;? Choisissez un créneau de 20 minutes&nbsp;: on vous appelle pour répondre à vos questions ou vous montrer l’appli.</p>
@@ -91,7 +91,7 @@ $a = elazyo_asset_base();
           <label for="f-objet">Objet</label>
           <div class="select">
             <select id="f-objet" name="objet" required aria-describedby="f-objet-err">
-              <option value="club-fondateur">Devenir Club Fondateur</option>
+              <option value="club-fondateur">Devenir Club Partenaire</option>
               <option value="demo">Demander une démo</option>
               <option value="question" selected>Poser une question</option>
               <option value="partenariat">Proposer un partenariat</option>

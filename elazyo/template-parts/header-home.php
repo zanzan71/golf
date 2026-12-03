@@ -1,6 +1,6 @@
 <?php
 /**
- * En-tête de la page d’accueil : bandeau Clubs Fondateurs, barre de navigation, menu mobile.
+ * En-tête de la page d’accueil : bandeau Clubs Partenaires, barre de navigation, menu mobile.
  *
  * @package ELAZYO
  */
@@ -13,7 +13,7 @@ $a = elazyo_asset_base();
   <div class="announce" id="annonce">
     <p class="container announce__inner">
       <span class="announce__text"><span class="announce__long"><?php echo elazyo_announce_text(); // Échappé dans la fonction. ?></span><span class="announce__short"><?php echo elazyo_announce_text( true ); // Échappé dans la fonction. ?></span></span>
-      <a class="announce__link" href="#clubs-fondateurs">Candidater<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="announce__link" href="#clubs-partenaires">Candidater<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </p>
   </div>
   <?php endif; ?>
@@ -27,7 +27,7 @@ $a = elazyo_asset_base();
         <li><a href="#application" data-nav>L’appli</a></li>
         <li><a href="#profils" data-nav>Pour qui</a></li>
         <li><a href="#my-card" data-nav>MY CARD</a></li>
-        <li><a href="#clubs-fondateurs" data-nav>Clubs Fondateurs</a></li>
+        <li><a href="#clubs-partenaires" data-nav>Clubs Partenaires</a></li>
         <li><a href="#contact" data-nav>Contact</a></li>
       </ul>
     </nav>
@@ -47,7 +47,7 @@ $a = elazyo_asset_base();
         <li><a href="#application">L’appli</a></li>
         <li><a href="#profils">Pour qui</a></li>
         <li><a href="#my-card">MY CARD</a></li>
-        <li><a href="#clubs-fondateurs">Clubs Fondateurs</a></li>
+        <li><a href="#clubs-partenaires">Clubs Partenaires</a></li>
         <li><a href="#faq">Questions</a></li>
         <?php if ( elazyo_news_url() ) : ?><li><a href="<?php echo esc_url( elazyo_news_url() ); ?>">Actualités</a></li><?php endif; ?>
         <li><a href="#contact">Contact</a></li>

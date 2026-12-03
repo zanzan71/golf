@@ -1,6 +1,6 @@
 <?php
 /**
- * Encadré « Club qui utilise ELAZYO » (section Clubs Fondateurs).
+ * Encadré « Club qui utilise ELAZYO » (section Clubs Partenaires).
  * Réglages : Apparence > Personnaliser > ELAZYO > Club qui utilise ELAZYO.
  *
  * @package ELAZYO

@@ -28,9 +28,9 @@ function elazyo_customize_register( $wp_customize ) {
 	);
 
 	$sections = array(
-		'elazyo_fondateurs' => array( 'Clubs Fondateurs et bandeau', 'Le nombre de places et la date de fin de gratuité sont repris dans le bandeau du haut, le billet et la liste des engagements. Pensez aussi à la question « ELAZYO est-il gratuit ? » dans FAQ.' ),
+		'elazyo_fondateurs' => array( 'Clubs Partenaires et bandeau', 'Le nombre de places et la date de fin de gratuité sont repris dans le bandeau du haut, le billet et la liste des engagements. Pensez aussi à la question « ELAZYO est-il gratuit ? » dans FAQ.' ),
 		'elazyo_accueil'    => array( 'Haut de page', 'Le grand titre s’écrit sur quatre lignes au plus. Le mot indiqué dans « Mot en couleur » est affiché en vert.' ),
-		'elazyo_preuve'     => array( 'Club qui utilise ELAZYO', 'Encadré de la section Clubs Fondateurs. Le témoignage ne s’affiche que s’il est rempli. N’indiquez que des chiffres et des propos réels, avec l’accord du club.' ),
+		'elazyo_preuve'     => array( 'Club qui utilise ELAZYO', 'Encadré de la section Clubs Partenaires. Le témoignage ne s’affiche que s’il est rempli. N’indiquez que des chiffres et des propos réels, avec l’accord du club.' ),
 		'elazyo_liens'      => array( 'Liens et contact', 'Les demandes envoyées par le formulaire arrivent dans le menu Demandes de l’administration et par e-mail à l’adresse indiquée ici (à défaut, celle de Réglages > Général).' ),
 		'elazyo_seo'        => array( 'Référencement', 'Utilisé seulement si aucune extension de référencement (Yoast SEO, Rank Math, SEOPress) n’est active. Sinon, réglez le titre et la description dans l’extension.' ),
 	);
@@ -49,7 +49,7 @@ function elazyo_customize_register( $wp_customize ) {
 	}
 
 	$fields = array(
-		// Clubs Fondateurs.
+		// Clubs Partenaires.
 		array( 'annonce_afficher', 'elazyo_fondateurs', 'checkbox', 'Afficher le bandeau en haut de l’accueil' ),
 		array( 'fondateurs_places', 'elazyo_fondateurs', 'number', 'Nombre de places' ),
 		array( 'fondateurs_date', 'elazyo_fondateurs', 'text', 'Gratuit jusqu’au', 'Par exemple : 30 juin 2027' ),

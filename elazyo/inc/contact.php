@@ -44,7 +44,7 @@ function elazyo_contact_profils() {
  */
 function elazyo_contact_objets() {
 	return array(
-		'club-fondateur' => 'Devenir Club Fondateur',
+		'club-fondateur' => 'Devenir Club Partenaire',
 		'demo'           => 'Demander une démo',
 		'question'       => 'Poser une question',
 		'partenariat'    => 'Proposer un partenariat',

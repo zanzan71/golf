@@ -10,12 +10,12 @@
 defined( 'ABSPATH' ) || exit;
 $a = elazyo_asset_base();
 ?>
-  <section class="fondateurs theme-night" id="clubs-fondateurs" aria-labelledby="fondateurs-titre">
+  <section class="fondateurs theme-night" id="clubs-partenaires" aria-labelledby="fondateurs-titre">
     <div class="container fondateurs__grid">
       <div class="fondateurs__aside">
         <div class="ticket" data-reveal>
           <p class="ticket__count"><span class="ticket__num" data-count-to="<?php echo esc_attr( elazyo_mod( 'fondateurs_places' ) ); ?>"><?php echo esc_html( elazyo_mod( 'fondateurs_places' ) ); ?></span><span class="ticket__unit">places</span></p>
-          <p class="ticket__label">de Club Fondateur cette saison</p>
+          <p class="ticket__label">de Club Partenaire cette saison</p>
           <p class="ticket__offer">ELAZYO gratuit pour tout le club jusqu’au <strong><?php echo esc_html( elazyo_mod( 'fondateurs_date' ) ); ?></strong></p>
           <svg class="ticket__chevron" aria-hidden="true"><use href="#i-big-chevron"/></svg>
         </div>
@@ -32,7 +32,7 @@ $a = elazyo_asset_base();
       <div class="fondateurs__copy">
         <h2 class="display display--1" id="fondateurs-titre" data-reveal="lines">
           <span class="line"><span>Devenez</span></span>
-          <span class="line"><span>Club Fondateur.</span></span>
+          <span class="line"><span>Club Partenaire.</span></span>
         </h2>
         <p class="lead" data-reveal>Nous installons ELAZYO avec vous, équipe par équipe, sans bousculer ce qui marche déjà.</p>
 
@@ -46,7 +46,7 @@ $a = elazyo_asset_base();
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>L’installation avec vos coachs</li>
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Un tutoriel vidéo d’une minute pour les familles</li>
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Une réponse sous 48&nbsp;h à tout problème</li>
-              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Un tarif Fondateur réservé pour la saison suivante, annoncé avant le 31 mars 2027</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Un tarif Partenaire réservé pour la saison suivante, annoncé avant le 31 mars 2027</li>
               <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>L’export de vos données à tout moment</li>
             </ul>
           </div>

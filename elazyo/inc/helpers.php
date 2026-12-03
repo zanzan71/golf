@@ -21,7 +21,7 @@ function elazyo_defaults() {
 		'calendly_url'       => 'https://calendly.com/jonathan-elazyo/echange',
 		'appstore_url'       => 'https://apps.apple.com/fr/app/elazyo/id6824994771',
 		'playstore_url'      => 'https://play.google.com/store/apps/details?id=fr.elazyo.app',
-		// Bandeau et offre Clubs Fondateurs.
+		// Bandeau et offre Clubs Partenaires.
 		'annonce_afficher'   => true,
 		'fondateurs_places'  => 100,
 		'fondateurs_date'    => '30 juin 2027',
@@ -158,16 +158,16 @@ function elazyo_hero_lines() {
 }
 
 /**
- * Texte du bandeau Clubs Fondateurs.
+ * Texte du bandeau Clubs Partenaires.
  *
  * @param bool $short Version courte pour les téléphones.
  * @return string HTML sûr.
  */
 function elazyo_announce_text( $short = false ) {
 	$places = (int) elazyo_mod( 'fondateurs_places' );
-	$text   = '<strong>Clubs Fondateurs</strong>&nbsp;: ' . esc_html( $places ) . ' places';
+	$text   = '<strong>Clubs Partenaires</strong>&nbsp;: ' . esc_html( $places ) . ' places';
 	if ( ! $short ) {
-		$text .= ', ELAZYO gratuit pour tout le club jusqu’au ' . esc_html( elazyo_mod( 'fondateurs_date' ) ) . '.';
+		$text .= ', gratuit pour tout le club jusqu’au ' . esc_html( elazyo_mod( 'fondateurs_date' ) ) . '.';
 	}
 	return $text;
 }
