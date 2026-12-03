@@ -82,7 +82,7 @@ function elazyo_customize_register( $wp_customize ) {
 		array( 'appstore_url', 'elazyo_liens', 'url', 'Lien App Store (iPhone)', 'Adresse complète de la fiche ELAZYO sur l’App Store.' ),
 		array( 'playstore_url', 'elazyo_liens', 'url', 'Lien Google Play (Android)', 'Adresse complète de la fiche ELAZYO sur Google Play.' ),
 		array( 'contact_email', 'elazyo_liens', 'email', 'E-mail qui reçoit les demandes' ),
-		array( 'calendly_url', 'elazyo_liens', 'url', 'Lien Calendly pour réserver une démo', 'Adresse complète du rendez-vous Calendly. Vide : le bouton « Réserver une démo » n’apparaît pas.' ),
+		array( 'calendly_url', 'elazyo_liens', 'url', 'Lien Calendly pour planifier un appel', 'Adresse complète du rendez-vous Calendly. Vide : le bouton « Planifier un appel » n’apparaît pas.' ),
 		array( 'instagram_url', 'elazyo_liens', 'url', 'Compte Instagram d’ELAZYO', 'Adresse complète. Sert à Google pour relier le site au compte.' ),
 		// Référencement.
 		array( 'seo_title', 'elazyo_seo', 'text', 'Titre de la page d’accueil dans Google' ),

@@ -20,7 +20,7 @@ $a = elazyo_asset_base();
         <p class="lead" data-reveal>Une démo, une candidature Club Fondateur, une question ou un partenariat&nbsp;: écrivez-nous, nous vous répondons par e-mail.</p>
         <?php if ( elazyo_mod( 'calendly_url' ) ) : ?>
         <div class="contact__demo" data-reveal>
-          <p>Vous préférez en parler de vive voix&#8239;? Choisissez un créneau de 20 minutes&nbsp;: on vous montre l’appli sur votre club.</p>
+          <p>Vous préférez en parler de vive voix<p>Vous préférez en parler de vive voix&#8239;? Choisissez un créneau de 20 minutes&nbsp;: on vous montre l’appli sur votre club.</p>#8239;? Choisissez un créneau de 20 minutes<p>Vous préférez en parler de vive voix&#8239;? Choisissez un créneau de 20 minutes&nbsp;: on vous montre l’appli sur votre club.</p>nbsp;: on vous appelle pour répondre à vos questions ou vous montrer l’appli.</p>
           <?php elazyo_demo_button( 'btn btn--elan btn--md' ); ?>
         </div>
         <?php endif; ?>

@@ -197,7 +197,7 @@ function elazyo_store_attrs() {
 }
 
 /**
- * Bouton « Réserver une démo » vers Calendly, ouvert dans un nouvel onglet (aucun script
+ * Bouton « Planifier un appel » vers Calendly, ouvert dans un nouvel onglet (aucun script
  * ni cookie de Calendly sur le site). Rien n’est affiché tant que le lien n’est pas renseigné.
  *
  * @param string $class Classes du bouton.
@@ -208,7 +208,7 @@ function elazyo_demo_button( $class = 'btn btn--ghost btn--lg' ) {
 		return;
 	}
 	printf(
-		'<a class="%1$s" href="%2$s" target="_blank" rel="noopener">Réserver une démo de 20 min<span class="sr-only"> (nouvel onglet)</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>',
+		'<a class="%1$s" href="%2$s" target="_blank" rel="noopener">Planifier un appel de 20 min<span class="sr-only"> (nouvel onglet)</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>',
 		esc_attr( $class ),
 		esc_url( $url )
 	);
