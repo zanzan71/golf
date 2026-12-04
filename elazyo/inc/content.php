@@ -60,10 +60,6 @@ function elazyo_faq_defaults() {
 			'answer'   => 'Sur iPhone et sur Android&nbsp;: téléchargez ELAZYO dans l’App Store ou sur Google Play.',
 		),
 		array(
-			'question' => 'Comment passer de SportEasy à ELAZYO ?',
-			'answer'   => 'Inutile de tout changer d’un coup. On commence avec 2 ou 3 équipes. Le coach envoie lui-même les liens d’activation à ses joueurs depuis l’appli, et chaque famille active son compte. Le reste du club suit quand il est prêt.',
-		),
-		array(
 			'question' => 'Comment sont protégées les données des enfants ?',
 			'answer'   => 'Chaque personne ne voit que ce qui la concerne, selon son rôle. Pour les plus jeunes, c’est un parent qui crée le compte. Une évaluation manquante ne compte jamais comme zéro, et le droit à l’image se règle personne par personne. La <a class="link" href="{confidentialite}">politique de confidentialité</a> détaille vos droits et la façon de les exercer.',
 		),
