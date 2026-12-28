@@ -23,11 +23,11 @@ html,body{background:#000;width:1920px;height:992px;overflow:hidden}
 .arrow{width:34px;height:34px;border-radius:17px;border:1px solid var(--ligne);display:flex;align-items:center;justify-content:center;color:var(--craie);font-size:17px}
 .lime{color:var(--lime)}
 .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.fade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,18,14,0) 30%,rgba(15,18,14,.55) 55%,rgba(15,18,14,.92) 78%,#0F120E 100%)}
+.fade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,18,14,0) 24%,rgba(15,18,14,.6) 48%,rgba(15,18,14,.93) 70%,#0F120E 100%)}
 .blur{position:absolute;inset:0;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
-  -webkit-mask-image:linear-gradient(180deg,transparent 42%,#000 80%);mask-image:linear-gradient(180deg,transparent 42%,#000 80%)}
+  -webkit-mask-image:linear-gradient(180deg,transparent 34%,#000 72%);mask-image:linear-gradient(180deg,transparent 34%,#000 72%)}
 .topfade{position:absolute;left:0;right:0;top:0;height:140px;background:linear-gradient(180deg,rgba(15,18,14,.55),rgba(15,18,14,0))}
-.logo{height:19px;display:block}
+.logo{height:19px;width:auto;display:block;align-self:flex-start}
 .row2{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
 .big{font-weight:500;font-size:64px;letter-spacing:-.05em;line-height:.9}
 .sep{height:1px;background:var(--ligne);margin:16px 0}
@@ -42,7 +42,7 @@ sup{font-size:.6em;vertical-align:.55em;letter-spacing:0}
 <img class="photo" src="src/bord-terrain.jpg" style="object-position:28% 50%"><div class="topfade"></div><div class="blur"></div><div class="fade"></div>
 <div class="hd"><img class="logo" src="src/logo-sur-nuit.png" alt=""><span class="lab" style="color:var(--craie);opacity:.8">1 / 7</span></div>
 <div style="position:absolute;left:36px;right:36px;bottom:34px">
- <div class="lab" style="margin-bottom:16px">Règlements FFF · saison 2026-2027</div>
+ <div class="lab" style="margin-bottom:16px;color:var(--craie);opacity:.75">Règlements FFF · saison 2026-2027</div>
  <div class="t t52"><b>Le mercato amateur</b><br><i>ferme le 31 janvier.</i></div>
  <div class="glass" style="margin-top:24px;padding:14px 14px 14px 20px;display:flex;justify-content:space-between;align-items:center">
   <span style="font-size:19px;letter-spacing:-.01em">5 règles à connaître avant la date</span>
@@ -62,7 +62,7 @@ sup{font-size:.6em;vertical-align:.55em;letter-spacing:0}
  <div class="p" style="margin-top:22px">La date qui compte : celle de l’enregistrement de la licence, pas celle où le joueur a dit oui.</div>
 </div></div><div class="ft"><span class="lab">Article 92</span><span class="arrow">→</span></div></div>
 <div class="s"><div class="hd"><span class="lab">2 · L’accord du club quitté</span><span class="lab">3 / 7</span></div>
-<div class="flow"><div class="t t50"><b>Hors période, il faut</b><br><i>l’accord du club quitté.</i></div>
+<div class="flow"><div class="t t50"><b>Il faut l’accord</b><br><i>du club quitté.</i></div>
 <div>
  <div class="p">Le club qui accueille le joueur demande cet accord dans Footclubs, avant de saisir la demande de licence.</div>
  <div class="card" style="margin-top:22px">
@@ -80,7 +80,7 @@ sup{font-size:.6em;vertical-align:.55em;letter-spacing:0}
  </div>
 </div></div><div class="ft"><span class="lab">Article 92</span><span class="arrow">→</span></div></div>
 <div class="s"><div class="hd"><span class="lab">4 · Les mutés</span><span class="lab">5 / 7</span></div>
-<div class="flow"><div class="t t50"><b>Combien de mutés</b><br><i>sur la feuille de match ?</i></div>
+<div class="flow"><div class="t t50"><b>Combien de mutés</b><br><i>sur la feuille ?</i></div>
 <div>
  <div class="card">
   <div class="lab">Seniors à 11 · U19 et plus</div>
@@ -111,50 +111,42 @@ sup{font-size:.6em;vertical-align:.55em;letter-spacing:0}
 </div></div><div class="ft"><span class="lab">elazyo.fr</span></div></div>
 <div class="s">
 <img class="photo" src="src/educateur-enfants.jpg" style="object-position:52% 50%"><div class="topfade"></div><div class="blur"></div><div class="fade"></div>
-<div class="hd"><img class="logo" src="src/logo-sur-nuit.png" alt=""><span class="lab" style="color:var(--craie);opacity:.8">1 / 7</span></div>
+<div class="hd"><img class="logo" src="src/logo-sur-nuit.png" alt=""><span class="lab" style="color:var(--craie);opacity:.8">1 / 6</span></div>
 <div style="position:absolute;left:36px;right:36px;bottom:34px">
- <div class="lab" style="margin-bottom:16px">Clubs partenaires · saison 2026-2027</div>
- <div class="t t52"><b>100 clubs partenaires.</b><br><i>Vos questions, nos réponses.</i></div>
+ <div class="lab" style="margin-bottom:16px;color:var(--craie);opacity:.75">Clubs partenaires · saison 2026-2027</div>
+ <div class="t t46"><b>100 clubs partenaires.</b><br><i>Vos questions, nos réponses.</i></div>
  <div style="margin-top:24px"><span class="chip">Gratuit pour tout le club jusqu’au 30 juin 2027</span></div>
 </div></div>
-<div class="s"><div class="hd"><span class="lab">Clubs partenaires</span><span class="lab">2 / 7</span></div>
-<div class="lab" style="position:absolute;left:36px;top:96px;color:var(--craie)">Ça coûte combien ?</div>
-<div class="flow"><div class="t t50"><b>Rien jusqu’au</b><br><i>30 juin 2027.</i></div>
+<div class="s"><div class="hd"><span class="lab">Clubs partenaires</span><span class="lab">2 / 6</span></div>
+<div class="flow"><div><div class="lab" style="color:var(--craie);margin-bottom:18px">Ça coûte combien ?</div><div class="t t50"><b>Rien jusqu’au</b><br><i>30 juin 2027.</i></div></div>
 <div><div class="p">Pour tout le club : les coachs, les joueurs, les parents, les bénévoles.</div>
   <div class="card" style="margin-top:22px"><div class="lab">Et après ?</div>
   <div style="font-size:21px;line-height:1.32;letter-spacing:-.02em;margin-top:8px">Un tarif Partenaire vous est réservé. Vous le connaîtrez avant le 31 mars 2027, pour en parler au bureau.</div></div></div></div><div class="ft"><span class="lab">elazyo.fr</span><span class="arrow">→</span></div></div>
-<div class="s"><div class="hd"><span class="lab">Clubs partenaires</span><span class="lab">3 / 7</span></div>
-<div class="lab" style="position:absolute;left:36px;top:96px;color:var(--craie)">Combien de temps pour démarrer ?</div>
-<div class="flow"><div class="t t50"><b>20 minutes</b><br><i>par coach.</i></div>
+<div class="s"><div class="hd"><span class="lab">Clubs partenaires</span><span class="lab">3 / 6</span></div>
+<div class="flow"><div><div class="lab" style="color:var(--craie);margin-bottom:18px">Combien de temps pour démarrer ?</div><div class="t t50"><b>20 minutes</b><br><i>par coach.</i></div></div>
 <div><div class="p">On installe l’appli avec chaque coach. Vous démarrez avec 2 équipes, pendant 8 semaines.</div>
   <div class="card" style="margin-top:22px"><div class="lab">Le reste du club</div>
   <div style="font-size:21px;line-height:1.32;letter-spacing:-.02em;margin-top:8px">Les autres équipes rejoignent l’appli quand vous le décidez.</div></div></div></div><div class="ft"><span class="lab">elazyo.fr</span><span class="arrow">→</span></div></div>
-<div class="s"><div class="hd"><span class="lab">Clubs partenaires</span><span class="lab">4 / 7</span></div>
-<div class="lab" style="position:absolute;left:36px;top:96px;color:var(--craie)">Et si les coachs ne s’en servent pas ?</div>
-<div class="flow"><div class="t t50"><b>Chacun ne voit que</b><br><i>ce qui le concerne.</i></div>
+<div class="s"><div class="hd"><span class="lab">Clubs partenaires</span><span class="lab">4 / 6</span></div>
+<div class="flow"><div><div class="lab" style="color:var(--craie);margin-bottom:18px">Et si les coachs ne s’en servent pas ?</div><div class="t t50"><b>Chacun ne voit que</b><br><i>ce qui le concerne.</i></div></div>
 <div><ul class="l card" style="padding:6px 22px">
    <li><span class="n">01</span><span>Le coach, son équipe.</span></li>
    <li><span class="n">02</span><span>Le parent, ses enfants et les trajets.</span></li>
    <li><span class="n">03</span><span>Le trésorier, les comptes.</span></li></ul>
-  <div class="p" style="margin-top:20px">Et on fait le point avec vous 15 minutes toutes les deux semaines.</div></div></div><div class="ft"><span class="lab">elazyo.fr</span><span class="arrow">→</span></div></div>
-<div class="s"><div class="hd"><span class="lab">Clubs partenaires</span><span class="lab">5 / 7</span></div>
-<div class="lab" style="position:absolute;left:36px;top:96px;color:var(--craie)">Et en cas de problème ?</div>
-<div class="flow"><div class="t t50"><b>Une réponse</b><br><i>sous 48 heures.</i></div>
-<div><div class="p">Une personne du club est notre référent. Elle nous fait remonter les questions, on s’occupe du reste.</div></div></div><div class="ft"><span class="lab">elazyo.fr</span><span class="arrow">→</span></div></div>
-<div class="s"><div class="hd"><span class="lab">Clubs partenaires</span><span class="lab">6 / 7</span></div>
-<div class="lab" style="position:absolute;left:36px;top:96px;color:var(--craie)">Concrètement, ça sert à quoi ?</div>
-<div class="flow"><div class="t t50"><b>Tout le club,</b><br><i>dans une seule appli.</i></div>
+  <div class="p" style="margin-top:20px">Et on reste là : un point de 15 minutes toutes les deux semaines, une réponse sous 48 h à chaque problème.</div></div></div><div class="ft"><span class="lab">elazyo.fr</span><span class="arrow">→</span></div></div>
+<div class="s"><div class="hd"><span class="lab">Clubs partenaires</span><span class="lab">5 / 6</span></div>
+<div class="flow"><div><div class="lab" style="color:var(--craie);margin-bottom:18px">Concrètement, ça sert à quoi ?</div><div class="t t50"><b>Tout le club,</b><br><i>dans une seule appli.</i></div></div>
 <div><ul class="l card" style="padding:6px 22px">
    <li><span class="n">01</span><span>Le covoit’ des matchs, retour compris.</span></li>
    <li><span class="n">02</span><span>Les missions des bénévoles : buvette, goûter, arbitre de touche.</span></li>
    <li><span class="n">03</span><span>Les cotisations et les licences, avec ce qui manque.</span></li>
    <li><span class="n">04</span><span>My Card, la carte de saison de chaque joueur.</span></li></ul></div></div><div class="ft"><span class="lab">elazyo.fr</span><span class="arrow">→</span></div></div>
-<div class="s"><div class="hd"><span class="lab">Clubs partenaires</span><span class="lab">7 / 7</span></div>
+<div class="s"><div class="hd"><span class="lab">Clubs partenaires</span><span class="lab">7 / 6</span></div>
 <div class="flow"><div class="t t50"><b>Votre club en fait partie ?</b><br><i>Candidatez dès cette semaine.</i></div>
 <div>
  <div class="card" style="display:flex;flex-direction:column;gap:16px">
   <img class="logo" style="height:17px" src="src/logo-sur-nuit.png" alt="">
-  <div style="font-size:21px;line-height:1.32;letter-spacing:-.02em">Le lien est dans la bio. Vous préférez en parler ? Réservez un appel de 30 minutes avec l’équipe.</div>
+  <div style="font-size:21px;line-height:1.32;letter-spacing:-.02em">Candidatez en ligne en quelques minutes. Vous préférez en parler d’abord ? Réservez un appel de 30 minutes avec l’équipe.</div>
  </div>
 </div></div><div class="ft"><span class="lab">elazyo.fr/clubs-partenaires</span></div></div></div><div id="ready">…</div>
 <script>
